@@ -1,22 +1,20 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Random Joke Generator</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="script.js" defer></script>
+    <meta charset="UTF-8">
+    <title>Random Joke Generator</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <main>
+
     <h1>Random Joke Generator</h1>
-    <p>Click below to get a random joke.</p>
-    <div id="joke" aria-live="polite">
-      <p id="setup"></p>
-      <p id="punchline"></p>
-    </div>
-    <button id="next">Next Joke</button>
-    <p id="status" role="status"></p>
-  </main>
+
+    <p id="joke">Loading joke...</p>
+
+    <button onclick="getJoke()">Next Joke</button>
+
+    <p id="message"></p>
+
+    <script src="script.js"></script>
 </body>
 </html>
